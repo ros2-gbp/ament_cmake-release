@@ -251,7 +251,7 @@ tracks:
       -i :{release_inc} --require-os fedora rhel
     devel_branch: jazzy
     last_release: master
-    last_version: 2.5.7
+    last_version: 2.5.8
     name: ament_cmake
     patches: null
     release_inc: '1'
