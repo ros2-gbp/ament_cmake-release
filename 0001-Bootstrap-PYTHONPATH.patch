@@ -1,4 +1,4 @@
-From 38cc27490a989540d93b37e3992cf879af91c3f2 Mon Sep 17 00:00:00 2001
+From a581475aedd5c360b8377f8749c741837eaf2f11 Mon Sep 17 00:00:00 2001
 From: Scott K Logan <logans@cottsay.net>
 Date: Tue, 19 Jan 2021 18:32:45 -0800
 Subject: [PATCH] Bootstrap PYTHONPATH
