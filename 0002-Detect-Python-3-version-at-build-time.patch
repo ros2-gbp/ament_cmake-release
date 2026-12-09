@@ -1,4 +1,4 @@
-From 174f976aeff536f1d1c8cd5ecab35f69d35850eb Mon Sep 17 00:00:00 2001
+From 7c7e099b548e9ab4bfe9b5d5ee466d5ed7f09ed3 Mon Sep 17 00:00:00 2001
 From: Scott K Logan <logans@cottsay.net>
 Date: Thu, 12 Dec 2024 14:29:24 -0600
 Subject: [PATCH 2/2] Detect Python 3 version at build time
