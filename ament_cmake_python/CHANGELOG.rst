@@ -2,32 +2,61 @@
 Changelog for package ament_cmake_python
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-2.5.8 (2026-12-09)
-------------------
+2.8.10 (2026-12-09)
+-------------------
 
-2.5.7 (2026-10-22)
+2.8.9 (2026-10-22)
 ------------------
-* fix<ament_cmake_package>: Fixed finding ament_cmake_core (`#645 <https://github.com/ament/ament_cmake//issues/645>`_) (`#647 <https://github.com/ament/ament_cmake//issues/647>`_)
+* fix<ament_cmake_package>: Fixed finding ament_cmake_core (`#645 <https://github.com/ament/ament_cmake//issues/645>`_) (`#649 <https://github.com/ament/ament_cmake//issues/649>`_)
 * Contributors: mergify[bot]
 
-2.5.6 (2026-02-23)
-------------------
-* Add missing dependency (`#617 <https://github.com/ament/ament_cmake/issues/617>`_) (`#619 <https://github.com/ament/ament_cmake/issues/619>`_)
-* Contributors: mergify[bot]
-
-2.5.5 (2026-01-13)
+2.8.8 (2026-07-28)
 ------------------
 
-2.5.4 (2025-04-24)
+2.8.7 (2026-04-08)
+------------------
+* feature: allow extending a python package in `ament_python_install_package` (`#587 <https://github.com/ament/ament_cmake//issues/587>`_)
+* Contributors: Nadav Elkabets
+
+2.8.6 (2026-02-23)
+------------------
+* Add missing dependency (`#617 <https://github.com/ament/ament_cmake/issues/617>`_)
+* Contributors: Robert Haschke
+
+2.8.5 (2026-01-13)
 ------------------
 
-2.5.3 (2024-12-18)
+2.8.4 (2025-07-01)
 ------------------
 
-2.5.2 (2024-07-02)
+2.8.3 (2025-06-19)
 ------------------
 
-2.5.1 (2024-06-27)
+2.8.2 (2025-06-04)
+------------------
+
+2.8.1 (2025-05-20)
+------------------
+
+2.8.0 (2025-04-24)
+------------------
+
+2.7.3 (2025-04-17)
+------------------
+
+2.7.2 (2024-11-19)
+------------------
+
+2.7.1 (2024-10-03)
+------------------
+
+2.7.0 (2024-06-25)
+------------------
+
+2.6.1 (2024-06-17)
+------------------
+
+2.6.0 (2024-04-26)
 ------------------
 
 2.5.0 (2024-04-16)
