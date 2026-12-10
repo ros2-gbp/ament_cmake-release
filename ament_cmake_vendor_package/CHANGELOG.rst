@@ -2,13 +2,30 @@
 Changelog for package ament_cmake_vendor_package
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-2.8.10 (2026-12-09)
--------------------
+2.9.4 (2026-12-09)
+------------------
+* Add rosdoc2 configuration to generate CMake API docs with CMinx (`#651 <https://github.com/ament/ament_cmake/issues/651>`_)
+  cminx markers are added to documentation sections of files.
+  Each package with a cmake/ directory gets a rosdoc2.yaml that sets
+  use_cminx, and its package.xml exports that file, so that rosdoc2
+  documents the CMake functions and macros from their CMinx comments.
+  Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+* Contributors: R Kent James
 
-2.8.9 (2026-10-22)
+2.9.3 (2026-10-22)
+------------------
+* ament_vendor: Add AMENT_VENDOR_POLICY CMake option (`#592 <https://github.com/ament/ament_cmake//issues/592>`_)
+* ament_cmake_vendor_package: forward compiler launchers (`#642 <https://github.com/ament/ament_cmake//issues/642>`_)
+* Use the SPDX identifier Apache-2.0 in package.xml license tags (`#634 <https://github.com/ament/ament_cmake//issues/634>`_)
+* Contributors: Michael Carroll, Silvio Traversaro
+
+2.9.2 (2026-09-03)
 ------------------
 
-2.8.8 (2026-07-28)
+2.9.1 (2026-07-02)
+------------------
+
+2.9.0 (2026-05-05)
 ------------------
 
 2.8.7 (2026-04-08)

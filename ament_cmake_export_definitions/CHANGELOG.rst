@@ -2,13 +2,28 @@
 Changelog for package ament_cmake_export_definitions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-2.8.10 (2026-12-09)
--------------------
+2.9.4 (2026-12-09)
+------------------
+* Add rosdoc2 configuration to generate CMake API docs with CMinx (`#651 <https://github.com/ament/ament_cmake/issues/651>`_)
+  cminx markers are added to documentation sections of files.
+  Each package with a cmake/ directory gets a rosdoc2.yaml that sets
+  use_cminx, and its package.xml exports that file, so that rosdoc2
+  documents the CMake functions and macros from their CMinx comments.
+  Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+* Contributors: R Kent James
 
-2.8.9 (2026-10-22)
+2.9.3 (2026-10-22)
+------------------
+* Use the SPDX identifier Apache-2.0 in package.xml license tags (`#634 <https://github.com/ament/ament_cmake//issues/634>`_)
+* Contributors: Michael Carroll
+
+2.9.2 (2026-09-03)
 ------------------
 
-2.8.8 (2026-07-28)
+2.9.1 (2026-07-02)
+------------------
+
+2.9.0 (2026-05-05)
 ------------------
 
 2.8.7 (2026-04-08)
