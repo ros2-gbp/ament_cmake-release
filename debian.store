@@ -1,1 +1,1 @@
-{"base": "c61820323", "parent": "debian/rolling/ament_cmake_gmock", "previous": "c19397fb2", "trim": "", "trimbase": ""}
+{"base": "dd0b5f63d8", "parent": "debian/rolling/ament_cmake_gmock", "previous": "42a7e6c7ae", "trim": "", "trimbase": ""}
